@@ -13,6 +13,8 @@ Updated 2026-10-28. Site is fully static HTML, deployed from GitHub main to Clou
 - Contact uses a native HTML POST form to Formspree; no JavaScript required.
 - Cloudflare Pages deploys from main; verify published output after commits before claiming it is live.
 
+- Use trailing slashes for directory URLs in internal links, canonical, both EN/HE hreflang links and sitemap.xml. Set lastmod per URL to the date of its last significant change (YYYY-MM-DD).
+
 ## Routes
 - / and /he/ — home; Artworks first, Jewelry second.
 - /artworks and /he/artworks — New Works and Cycles / סחרורים.
